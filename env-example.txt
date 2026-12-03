@@ -1,0 +1,22 @@
+# Required on first start (creates the first admin only if there are no users yet)
+ADMIN_USERNAME=admin
+ADMIN_PASSWORD=choose-a-long-password-here
+ADMIN_EMAIL=you@example.com
+
+# Where the database and backups are stored. MUST be on persistent storage.
+DATA_DIR=/data
+
+# Behind HTTPS hosting (almost always): leave these as they are
+COOKIE_SECURE=1
+TRUST_PROXY=1
+# The public address of the site, used in password-reset emails
+PUBLIC_URL=https://your-site.example.com
+
+# Optional: email for password-reset links and off-site backups
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=587
+SMTP_USER=you@gmail.com
+SMTP_PASSWORD=app-password-not-your-normal-password
+SMTP_FROM=you@gmail.com
+BACKUP_EMAIL=you@gmail.com
+BACKUP_KEEP=30
